@@ -17,4 +17,5 @@ In order to be able to view as well as use this login system, python app must be
 ## Usage section
 The program is quite self-explanatory, it is easy to use following the given comments and code
 
-###PROJECT URL https://github.com/Phylly04/New-project.wiki.git
+###PROJECT URL 
+https://github.com/Phylly04/New-project.git
